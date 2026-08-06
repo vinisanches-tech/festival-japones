@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="css.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geomini:wght@200..800&display=swap" rel="stylesheet">
@@ -55,7 +55,7 @@
 
         <section class="videoEvento">
 
-            <p>Confira o vídeo para saber mais comidas do evento!</p>
+            <p>Confira o vídeo para saber mais sobre o evento!</p>
 
             <video class="video" controls>
                 <source src="media/videojap.mp4" type="video/mp4">
@@ -63,9 +63,56 @@
             </video>
         </section>
 
-        <div class="encerramento"><h2>Venha participar!</h2></div>
+        <div class="encerramento">
+            <h2>Venha participar!</h2>
+        </div>
 
-        <button>Garantir Ingresso</button>
+        <div class="botao1">
+            <button id="btnGarantir" class="btnGarantir"><strong>Garantir Ingresso</strong></button>
+        </div>
+
+        <!-- form comprar Ingresso -->
+
+        <div  id="caixaIngresso" class="caixaIngresso">
+            <div class="formIngresso">
+                <form action="#">
+
+                <div class="seuNome">
+                    <label for="name">Nome:</label>
+                    <input type="name" required>
+                </div>
+
+                <div class="seuEmail">
+                    <label for="name">Email:</label>
+                    <input type="email" required>
+                </div>
+
+                <div class="seuCPF">
+                    <label for="name">CPF:</label>
+                    <input type="number" required>
+                </div>
+
+                <div class="selData">
+
+                    <h3>Selecione a data do ingresso:</h3>
+
+                    <label for="checkbox"><input type="checkbox">01/08 <strong>R$35</strong></label>
+                    <label for="checkbox"><input type="checkbox">02/08 <strong>R$35</strong></label>
+                    <label for="checkbox"><input type="checkbox">03/08 <strong>R$35</strong></label>
+                    <label for="checkbox"><input type="checkbox">04/08 <strong>R$35</strong></label>
+                    <label for="checkbox"><input type="checkbox">05/08 <strong>R$35</strong></label>
+                    <label for="checkbox"><input type="checkbox">06/08 <strong>R$35</strong></label>
+                    <label for="checkbox"><input type="checkbox">07/08 <strong>R$35</strong></label>
+                    
+                    <p class="quantidade">Quantidade: </p>
+
+                    <p class="valor">Valor: </p>
+                </div>
+
+                <button class="btnComprar">Finalizar Compra</button>
+                </form>
+            </div>
+        </div>
         
 
     </main>
@@ -84,6 +131,8 @@
   }
 }
 </script>
-    <script type="module" src="script.js"></script>
+
+    <script type="module" src="scriptBtn.js"></script>
+    <script type="module" src="script3D.js"></script>
 </body>
 </html>

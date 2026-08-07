@@ -1,53 +1,53 @@
-* { 
+* {
     margin: 0;
     padding: 0;
-    border: 0;  
+    border: 0;
     box-sizing: border-box;
     font-family: "Geomini", sans-serif;
 }
 
 header {
-    background-color: darkred;
+    background-color: #600618;
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 5vw;
     width: 100%;
 }
 
 body {
-    background-color:#f1dede;
+    background-color:#ffffff;
 }
 
 .imgcapa {
-    width: 350px;
+    width: 20vw;
     height: auto;
 }
 
 .capa {
-    
+
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px;
+    background-color: #600618;
 }
 
 .sobre {
-    padding: 80px;
-    margin-left: 225px;
-    padding-bottom: 25px;
+    padding: 4.17vw;
+    margin-left: auto;
+    padding-bottom: 1.3vw;
 }
 
 article p {
-    padding: 10px;
+    padding: 0.52vw;
 }
 
 .divObjetos { /* Cria as bordas e quadrantes para os objetos */
-    width: 1300px;
-    height: 300px;
-    margin: 15px auto;
+    width: 67.71vw;
+    height: 15.63vw;
+    margin: auto;
 
-    border: 3px solid black;
-    border-radius: 18px;
+    border: 0.16vw solid black;
+    border-radius: 0.94vw;
 
     background: /* cria as linhas separando os quadrantes */
         linear-gradient(
@@ -69,52 +69,72 @@ article p {
         ),
         rgba(255,255,255,0.08);
 
-    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    box-shadow: 0 0.52vw 1.3vw rgba(0,0,0,0.25);
 }
 
 .legendas {
-    width: 1300px;
-    margin: 2px auto 0;
+    width: 67.71vw;
+    margin: auto auto 0;
 
     display: grid;
     grid-template-columns: repeat(4, 1fr);
 
     text-align: center;
-    font-size: 20px;
+    font-size: 1.04vw;
     font-weight: bold;
-    border-bottom: 100px ;
+    border-bottom: 5.21vw;
+}
+
+.btnComidas {
+    padding: 3.04vw;
+    display: flex;
+    justify-content: center;
+    
 }
 
 .mais {
-    width: 1500px;
-    margin: 10px auto 0;
-    text-align: right;
+    width: 20.71vw;
+    margin: 0.52vw auto 0;
+    display: flex;
+    justify-content: center;
+    text-align: center;
     font-weight: bold;
-    font-size: 20px;
-    padding-top: 20px;
-    padding-bottom: 100px;
+    font-size: 1.04vw;
+    padding: 1.04vw;
+
+    background-color: #600618;
+    color: white;
+    border: 0.16vw solid black;
+    border-radius: 0.94vw;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.mais:hover {
+    background-color: rgb(170, 0, 0);
+    transform: scale(1.03);
 }
 
 .videoEvento {
     text-align: center;
-    margin: 50px 0;
+    margin: auto 0;
 }
 
 .videoEvento p {
-    font-size: 22px;
+    font-size: 1.15vw;
     font-weight: bold;
-    margin-bottom: 20px;
+    margin-bottom: auto;
 }
 
 .video {
-    width: 800px;
+    width: 41.67vw;
     max-width: 50%;
     height: auto;
 
-    border: 3px solid #222;
-    border-radius: 15px;
+    border: 0.16vw solid #222;
+    border-radius: 0.78vw;
 
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 0.52vw 1.3vw rgba(0, 0, 0, 0.25);
 }
 
 .encerramento{
@@ -122,27 +142,31 @@ article p {
 }
 
 .encerramento h2 {
-    padding: 20px;
-    padding-top: 100px;
+    padding: 1.04vw;
+    padding-top: 5.21vw;
 }
 
 .botao1 {
     text-align: center;
     display: flex;
     justify-content: center;
-    border-top: 5px;
-    padding-bottom: 30px;
+    border-top: 0.26vw;
+    padding-bottom: 1.56vw;
 }
 
 .btnGarantir {
-    text-align: center;
+    width: 20.71vw;
+    margin: 0.52vw auto 0;
     display: flex;
     justify-content: center;
-    border: 2px solid black;
-    padding: 30px;
-    background: darkred;
-    border-radius: 3vh;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.04vw;
+    padding: 1.04vw;
+    background-color: #600618;
     color: white;
+    border: 0.16vw solid black;
+    border-radius: 0.94vw;
     cursor: pointer;
     transition: 0.3s;
 
@@ -162,74 +186,74 @@ article p {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 60px 20px;
+    padding: 3.13vw 1.04vw;
 }
 
 .formIngresso {
-    width: 500px;
+    width: 26.04vw;
     background-color: white;
-    border: 2px solid #222;
-    border-radius: 15px;
-    padding: 30px;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    border: 0.1vw solid #222;
+    border-radius: 0.78vw;
+    padding: 1.56vw;
+    box-shadow: 0 0.52vw 1.04vw rgba(0, 0, 0, 0.2);
 }
 
 .formIngresso form {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 1.04vw;
 }
 
 .formIngresso label {
     display: block;
     font-weight: bold;
-    margin-bottom: 8px;
+    margin-bottom: auto;
 }
 
 .formIngresso input {
     width: 100%;
-    padding: 12px;
-    border: 1px solid #999;
-    border-radius: 8px;
-    font-size: 16px;
+    padding: 0.63vw;
+    border: 0.05vw solid #999;
+    border-radius: 0.42vw;
+    font-size: 0.83vw;
 }
 
 .selData {
-    border-top: 1px solid #ccc;
-    border-bottom: 1px solid #ccc;
-    padding: 20px 0;
+    border-top: 0.05vw solid #ccc;
+    border-bottom: 0.05vw solid #ccc;
+    padding: 1.04vw 0;
 }
 
 .selData h3 {
-    margin-bottom: 20px;
+    margin-bottom: auto;
 }
 
 .selData label {
     display: block;
-    margin-bottom: 12px;
+    margin-bottom: auto;
     cursor: pointer;
 }
 
 .selData input[type="checkbox"] {
     width: auto;
-    margin-right: 10px;
+    margin-right: auto;
 }
 
 .quantidade, .valor {
-    margin-top: 15px;
-    font-size: 18px;
+    margin-top: auto;
+    font-size: 0.94vw;
     font-weight: bold;
 }
 
 .btnComprar {
-    margin-top: 20px;
-    padding: 15px;
-    font-size: 18px;
+    margin-top: auto;
+    padding: 0.78vw;
+    font-size: 0.94vw;
     font-weight: bold;
     color: white;
-    background-color: darkred;
-    border: 2px solid black;
-    border-radius: 8px;
+    background-color: #600618;
+    border: 0.1vw solid black;
+    border-radius: 0.42vw;
     cursor: pointer;
     transition: 0.3s;
 }
@@ -240,15 +264,16 @@ article p {
 }
 
 footer {
-    background-color: darkred;
+    background-color: #600618;
     color: white;
-    padding: 15px;
+    padding: 1.78vw;
     width: 100%;
     text-align: center;
     display: flex;
-    justify-content: center;
+    justify-content: right;
 }
 
 footer p {
-    margin: 10px;
+    margin: auto;
+    text-align: center;
 }

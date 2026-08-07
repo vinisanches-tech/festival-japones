@@ -123,5 +123,14 @@ window.addEventListener("load", () => {
     }
 
     animate()
+
+     //atualiza camera e renderizador quando a tela é redimensionada, mantendo os objetos dentro do divObjetos
+    window.addEventListener("resize", () => {
+        camera.aspect = divObjetos.clientWidth / divObjetos.clientHeight;
+        camera.updateProjectionMatrix();
+
+        renderizador.setSize(divObjetos.clientWidth, divObjetos.clientHeight);
+    });
+    
 });
 

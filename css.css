@@ -1,3 +1,4 @@
+/* configuração de dimensionamento total da página  */
 * {
     margin: 0;
     padding: 0;
@@ -6,41 +7,51 @@
     font-family: "Geomini", sans-serif;
 }
 
+/* dimensionamento e cor do cabeçalho */
 header {
     background-color: #600618;
     color: white;
     text-align: center;
-    padding: 5vw;
+    padding: 2vw;
     width: 100%;
 }
 
-body {
-    background-color:#ffffff;
-}
-
+/*  tamanho imagem do cabeçalho */
 .imgcapa {
     width: 20vw;
     height: auto;
 }
 
+/* dimensionamento da imagem do cabeçalho */
 .capa {
 
     display: flex;
     justify-content: center;
     align-items: center;
     background-color: #600618;
+    
 }
 
+/* ajuste de dimensionamento da .sobre e tags dentro dela */
 .sobre {
     padding: 4.17vw;
     margin-left: auto;
     padding-bottom: 1.3vw;
 }
 
+.sobre h2 {
+    font-size: 1.5vw;
+}
+
+.sobre p {
+    font-size: 1vw;
+}
+
 article p {
     padding: 0.52vw;
 }
 
+/*  objetos 3D inseridos com script, ajuste de dimensionamento e criação da borda do campo dos elementos */
 .divObjetos { /* Cria as bordas e quadrantes para os objetos */
     width: 67.71vw;
     height: 15.63vw;
@@ -85,6 +96,7 @@ article p {
     border-bottom: 5.21vw;
 }
 
+/*  dimensionamento externo do botão */
 .btnComidas {
     padding: 3.04vw;
     display: flex;
@@ -92,6 +104,7 @@ article p {
     
 }
 
+/* dimensionamento e configurações do botão */
 .mais {
     width: 20.71vw;
     margin: 0.52vw auto 0;
@@ -110,11 +123,13 @@ article p {
     transition: 0.3s;
 }
 
+/* ao colocar mouse em cima, aumentar e trocar cor */
 .mais:hover {
     background-color: rgb(170, 0, 0);
     transform: scale(1.03);
 }
 
+/* configurações do espaço do vídeo */
 .videoEvento {
     text-align: center;
     margin: auto 0;
@@ -127,7 +142,7 @@ article p {
 }
 
 .video {
-    width: 41.67vw;
+    width: 41vw;
     max-width: 50%;
     height: auto;
 
@@ -137,6 +152,87 @@ article p {
     box-shadow: 0 0.52vw 1.3vw rgba(0, 0, 0, 0.25);
 }
 
+/* configurações do espaço do carrossel de imagens */
+ .eventos {
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    padding: 2vw;
+ }
+
+ .eventos h2 {
+    font-size: 1.5vw;
+    margin-bottom: 1vw;
+}
+
+.eventos p {
+    font-size: 1vw;
+    margin: 0;
+}
+
+.carrossel {
+    margin: auto;
+    width: 65%;
+    height: auto;
+    border-right: 0.2vw solid black;
+    border-left: 0.2vw solid black;
+    display: flex;
+    overflow: hidden;
+}
+
+/* remover barra de rolagem */
+.carrossel::-webkit-scrollbar {
+    display: none;
+}
+
+/* dimensionamento e movimentação dos elementos */
+.grupo { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    animation: spin 20s infinite linear;
+    padding-right: 1em;
+}
+
+/* configuração dos cartões internos do carrossel */
+.card {
+    flex: 0 0 20vw;
+    height: 25vw;
+    padding: 1vw;
+    background: lightgray;
+    border-radius: 0.5vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card figcaption {
+    margin-top: 1vw;
+    font-size: clamp(18px, 2.5vw, 35px);
+    text-align: center;
+    line-height: 1.1;
+}
+
+
+@keyframes spin {
+    /* cria animação de movimentação do carrossel */
+
+    from {translate: 0;}
+    to {translate: -100%;}
+}
+
+/* dimensionamento do botão de comprar ingresso e texto acima */
 .encerramento{
     text-align:center
 }
@@ -154,6 +250,7 @@ article p {
     padding-bottom: 1.56vw;
 }
 
+/* configuração do botão */
 .btnGarantir {
     width: 20.71vw;
     margin: 0.52vw auto 0;
@@ -172,17 +269,20 @@ article p {
 
 }
 
+/* ao colocar mouse em cima, aumentar e trocar cor */
 .btnGarantir:hover {
     background-color: rgb(170, 0, 0);
     transform: scale(1.03);
 }
 
+/* configuração caixa do formulário */
 .caixaIngresso {
-
+/* caso não clique no botão, não aparece formulário */
     display: none;
 }
 
 .caixaIngresso.ativo {
+    /* ao clicar no botão, formulário aparece */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -263,6 +363,7 @@ article p {
     transform: scale(1.03);
 }
 
+/* configuração rodapé */
 footer {
     background-color: #600618;
     color: white;

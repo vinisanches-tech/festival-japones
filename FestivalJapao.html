@@ -33,12 +33,19 @@
 
     <main>
 
+        <!-- espaço de informações iniciais do festival  -->
         <article class="sobre">
-            <h2>Sobre o evento</h2>
-            <p>A praça de gastronomia terá pratos típicos das 47 províncias japonesas,
-                confira alguns que aparecerão no festival: </p>
+            <h2>Sobre o festival</h2>
+            <p>Considerado o maior festival da cultura japonesa do mundo fora do Japão. Ele ocorre anualmente
+                 no São Paulo Expo, reunindo culinária típica das províncias, shows de taikô, danças, 
+                 exposições culturais e espaço pop/cosplay.
+
+                A praça de gastronomia terá pratos típicos das 47 províncias japonesas,
+                confira alguns que aparecerão no festival:
+            </p>
         </article>
 
+        <!-- espaço para informação dos alimentos -->
         <section class="alimentos">
             <div class="divObjetos"></div>
             <div class="legendas">
@@ -49,19 +56,89 @@
             </div>
 
             <div class="btnComidas">
-            <button class="mais" onclick="window.location.href='pratos.html'">E muito mais! Confira</button>
+            <button class="mais" onclick="window.location.href='pratos.html'">Confira todo cardápio</button>
             </div>
         </section>
 
+        <!-- espaço para vídeo -->
         <section class="videoEvento">
 
-            <p>Confira o vídeo para saber mais sobre o evento!</p>
+            <p>Confira o vídeo para saber mais sobre o festival!</p>
 
             <video class="video" controls>
                 <source src="media/videojap.mp4" type="video/mp4">
             Erro carregamento do vídeo
             </video>
         </section>
+
+        <!-- espaço para informação dos eventos ao vivo -->
+        <section class="eventos">
+
+            <h2>Eventos ao vivo</h2>
+
+            <p>confira a programação dos eventos que acontecerão ao vivo no local</p>
+        </section>
+        
+        <!-- carrossel de imagens circulando infinitamente sobre os eventos -->
+
+            <div class="carrossel">
+                <div class="grupo"> 
+
+                <div class="card">
+                    <img src="media/abertura.png" alt="abertura">
+                    <figcaption>Cerimônia de Abertura</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/taiko.png" alt="taiko">
+                    <figcaption>Taiko e Tambores Japoneses</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/desfile.png" alt="desfile">
+                    <figcaption>Desfile das 47 províncias</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/cosplay.jpg" alt="cosplay">
+                    <figcaption>Concurso Cosplay</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/danças.png" alt="danças">
+                    <figcaption>Danças regionais</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/roleta.png" alt="sorteios">
+                    <figcaption>Sorteios</figcaption>
+                </div>
+
+                </div> 
+                <div class="grupo"> 
+
+                <div class="card">
+                    <img src="media/abertura.png" alt="abertura">
+                    <figcaption>Cerimônia de Abertura</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/taiko.png" alt="taiko">
+                    <figcaption>Taiko e Tambores Japoneses</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/desfile.png" alt="desfile">
+                    <figcaption>Desfile das 47 províncias</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/cosplay.jpg" alt="cosplay">
+                    <figcaption>Concurso Cosplay</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/danças.png" alt="danças">
+                    <figcaption>Danças regionais</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/roleta.png" alt="sorteios">
+                    <figcaption>Sorteios</figcaption>
+                </div>
+
+                </div>   
+            </div>
 
         <div class="encerramento">
             <h2>Venha participar!</h2>
@@ -89,7 +166,7 @@
 
                 <div class="seuCPF">
                     <label for="name">CPF:</label>
-                    <input type="number" required>
+                    <input type="text" required>
                 </div>
 
                 <div class="selData">
@@ -118,11 +195,12 @@
     </main>
 
     <footer>
-        <p>Informações de contato:</p>
+        <h2>Informações de contato:</h2>
         <p>Telefone: 92392-32932</p>
         <p>Email: semj@gmail.com</p>
     </footer>
 
+    <!-- scripts -->
     <script type="importmap">
        {
   "imports": {

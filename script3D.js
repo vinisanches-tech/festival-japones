@@ -74,7 +74,7 @@ window.addEventListener("load", () => {
         cena.add(onigiri);
     }); 
 
-    //INSERIR OBJETO 3D GUIOZA
+    //INSERIR OBJETO 3D DANGO
 
     loader.load("media/dango.glb", (objetoCarregado) => {
         dango = objetoCarregado.scene;

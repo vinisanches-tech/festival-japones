@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="css.css">
+    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geomini:wght@200..800&display=swap" rel="stylesheet">
@@ -13,18 +14,18 @@
 </head>
 
 <body>
-    
-    <header>
 
-         <section class="capa">
-        <img src="media/logo.png" class="imgcapa" alt="festival japao logo">
-    </section>
+    <header id="cabecalho">
+
+        <section class="capa">
+            <img src="media/logo.png" class="imgcapa" alt="festival japao logo">
+        </section>
 
         <div class="info1">
 
-        <ul>Data: de 01/08 a 07/08</ul>
-        <ul>Horário: das 10h às 21h</ul>
-        <ul>Local: São Paulo Expo. Rod. dos Imigrantes, 1 - 5 km - Vila Água Funda, São Paulo</ul>
+            <ul>Data: de 01/08 a 07/08</ul>
+            <ul>Horário: das 10h às 21h</ul>
+            <ul>Local: São Paulo Expo. Rod. dos Imigrantes, 1 - 5 km - Vila Água Funda, São Paulo</ul>
 
         </div>
 
@@ -37,8 +38,8 @@
         <article class="sobre">
             <h2>Sobre o festival</h2>
             <p>Considerado o maior festival da cultura japonesa do mundo fora do Japão. Ele ocorre anualmente
-                 no São Paulo Expo, reunindo culinária típica das províncias, shows de taikô, danças, 
-                 exposições culturais e espaço pop/cosplay.
+                no São Paulo Expo, reunindo culinária típica das províncias, shows de taikô, danças,
+                exposições culturais e espaço pop/cosplay.
 
                 A praça de gastronomia terá pratos típicos das 47 províncias japonesas,
                 confira alguns que aparecerão no festival:
@@ -56,7 +57,7 @@
             </div>
 
             <div class="btnComidas">
-            <button class="mais" onclick="window.location.href='pratos.html'">Confira todo cardápio</button>
+                <button class="mais" onclick="window.location.href='pratos.html'">Confira todo cardápio</button>
             </div>
         </section>
 
@@ -67,7 +68,7 @@
 
             <video class="video" controls>
                 <source src="media/videojap.mp4" type="video/mp4">
-            Erro carregamento do vídeo
+                Erro carregamento do vídeo
             </video>
         </section>
 
@@ -78,11 +79,11 @@
 
             <p>confira a programação dos eventos que acontecerão ao vivo no local</p>
         </section>
-        
+
         <!-- carrossel de imagens circulando infinitamente sobre os eventos -->
 
-            <div class="carrossel">
-                <div class="grupo"> 
+        <div class="carrossel">
+            <div class="grupo">
 
                 <div class="card">
                     <img src="media/abertura.png" alt="abertura">
@@ -109,36 +110,36 @@
                     <figcaption>Sorteios</figcaption>
                 </div>
 
-                </div> 
-                <div class="grupo"> 
-
-                <div class="card">
-                    <img src="media/abertura.png" alt="abertura">
-                    <figcaption>Cerimônia de Abertura</figcaption>
-                </div>
-                <div class="card">
-                    <img src="media/taiko.png" alt="taiko">
-                    <figcaption>Taiko e Tambores Japoneses</figcaption>
-                </div>
-                <div class="card">
-                    <img src="media/desfile.png" alt="desfile">
-                    <figcaption>Desfile das 47 províncias</figcaption>
-                </div>
-                <div class="card">
-                    <img src="media/cosplay.jpg" alt="cosplay">
-                    <figcaption>Concurso Cosplay</figcaption>
-                </div>
-                <div class="card">
-                    <img src="media/danças.png" alt="danças">
-                    <figcaption>Danças regionais</figcaption>
-                </div>
-                <div class="card">
-                    <img src="media/roleta.png" alt="sorteios">
-                    <figcaption>Sorteios</figcaption>
-                </div>
-
-                </div>   
             </div>
+            <div class="grupo">
+
+                <div class="card">
+                    <img src="media/abertura.png" alt="abertura">
+                    <figcaption>Cerimônia de Abertura</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/taiko.png" alt="taiko">
+                    <figcaption>Taiko e Tambores Japoneses</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/desfile.png" alt="desfile">
+                    <figcaption>Desfile das 47 províncias</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/cosplay.jpg" alt="cosplay">
+                    <figcaption>Concurso Cosplay</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/danças.png" alt="danças">
+                    <figcaption>Danças regionais</figcaption>
+                </div>
+                <div class="card">
+                    <img src="media/roleta.png" alt="sorteios">
+                    <figcaption>Sorteios</figcaption>
+                </div>
+
+            </div>
+        </div>
 
         <div class="encerramento">
             <h2>Venha participar!</h2>
@@ -150,47 +151,47 @@
 
         <!-- form comprar Ingresso -->
 
-        <div  id="caixaIngresso" class="caixaIngresso">
+        <div id="caixaIngresso" class="caixaIngresso">
             <div class="formIngresso">
                 <form action="#">
 
-                <div class="seuNome">
-                    <label for="name">Nome:</label>
-                    <input type="name" required>
-                </div>
+                    <div class="seuNome">
+                        <label for="name">Nome:</label>
+                        <input type="name" required>
+                    </div>
 
-                <div class="seuEmail">
-                    <label for="name">Email:</label>
-                    <input type="email" required>
-                </div>
+                    <div class="seuEmail">
+                        <label for="name">Email:</label>
+                        <input type="email" required>
+                    </div>
 
-                <div class="seuCPF">
-                    <label for="name">CPF:</label>
-                    <input type="text" required>
-                </div>
+                    <div class="seuCPF">
+                        <label for="name">CPF:</label>
+                        <input type="text" required>
+                    </div>
 
-                <div class="selData">
+                    <div class="selData">
 
-                    <h3>Selecione a data do ingresso:</h3>
+                        <h3>Selecione a data do ingresso:</h3>
 
-                    <label for="checkbox"><input type="checkbox">01/08 <strong>R$35</strong></label>
-                    <label for="checkbox"><input type="checkbox">02/08 <strong>R$35</strong></label>
-                    <label for="checkbox"><input type="checkbox">03/08 <strong>R$35</strong></label>
-                    <label for="checkbox"><input type="checkbox">04/08 <strong>R$35</strong></label>
-                    <label for="checkbox"><input type="checkbox">05/08 <strong>R$35</strong></label>
-                    <label for="checkbox"><input type="checkbox">06/08 <strong>R$35</strong></label>
-                    <label for="checkbox"><input type="checkbox">07/08 <strong>R$35</strong></label>
-                    
-                    <p class="quantidade">Quantidade: </p>
+                        <label for="checkbox"><input type="checkbox">01/08 <strong>R$35</strong></label>
+                        <label for="checkbox"><input type="checkbox">02/08 <strong>R$35</strong></label>
+                        <label for="checkbox"><input type="checkbox">03/08 <strong>R$35</strong></label>
+                        <label for="checkbox"><input type="checkbox">04/08 <strong>R$35</strong></label>
+                        <label for="checkbox"><input type="checkbox">05/08 <strong>R$35</strong></label>
+                        <label for="checkbox"><input type="checkbox">06/08 <strong>R$35</strong></label>
+                        <label for="checkbox"><input type="checkbox">07/08 <strong>R$35</strong></label>
 
-                    <p class="valor">Valor: </p>
-                </div>
+                        <p class="quantidade">Quantidade: </p>
 
-                <button class="btnComprar">Finalizar Compra</button>
+                        <p class="valor">Valor: </p>
+                    </div>
+
+                    <button class="btnComprar">Finalizar Compra</button>
                 </form>
             </div>
         </div>
-        
+
 
     </main>
 
@@ -213,4 +214,5 @@
     <script type="module" src="scriptBtn.js"></script>
     <script type="module" src="script3D.js"></script>
 </body>
+
 </html>

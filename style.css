@@ -1,3 +1,4 @@
+/* site index */
 /* configuração de dimensionamento total da página  */
 * {
     margin: 0;
@@ -8,7 +9,7 @@
 }
 
 /* dimensionamento e cor do cabeçalho */
-header {
+#cabecalho {
     background-color: #600618;
     color: white;
     text-align: center;
@@ -29,7 +30,7 @@ header {
     justify-content: center;
     align-items: center;
     background-color: #600618;
-    
+
 }
 
 /* ajuste de dimensionamento da .sobre e tags dentro dela */
@@ -52,7 +53,8 @@ article p {
 }
 
 /*  objetos 3D inseridos com script, ajuste de dimensionamento e criação da borda do campo dos elementos */
-.divObjetos { /* Cria as bordas e quadrantes para os objetos */
+.divObjetos {
+    /* Cria as bordas e quadrantes para os objetos */
     width: 67.71vw;
     height: 15.63vw;
     margin: auto;
@@ -60,9 +62,9 @@ article p {
     border: 0.16vw solid black;
     border-radius: 0.94vw;
 
-    background: /* cria as linhas separando os quadrantes */
-        linear-gradient(
-            to right,
+    background:
+        /* cria as linhas separando os quadrantes */
+        linear-gradient(to right,
             transparent 24.8%,
             black 24.8%,
             black 25%,
@@ -76,11 +78,10 @@ article p {
             transparent 74.8%,
             black 74.8%,
             black 75%,
-            transparent 75%
-        ),
-        rgba(255,255,255,0.08);
+            transparent 75%),
+        rgba(255, 255, 255, 0.08);
 
-    box-shadow: 0 0.52vw 1.3vw rgba(0,0,0,0.25);
+    box-shadow: 0 0.52vw 1.3vw rgba(0, 0, 0, 0.25);
 }
 
 .legendas {
@@ -101,7 +102,7 @@ article p {
     padding: 3.04vw;
     display: flex;
     justify-content: center;
-    
+
 }
 
 /* dimensionamento e configurações do botão */
@@ -153,14 +154,14 @@ article p {
 }
 
 /* configurações do espaço do carrossel de imagens */
- .eventos {
+.eventos {
     width: 80%;
     margin: 0 auto;
     text-align: center;
     padding: 2vw;
- }
+}
 
- .eventos h2 {
+.eventos h2 {
     font-size: 1.5vw;
     margin-bottom: 1vw;
 }
@@ -186,7 +187,7 @@ article p {
 }
 
 /* dimensionamento e movimentação dos elementos */
-.grupo { 
+.grupo {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -228,13 +229,18 @@ article p {
 @keyframes spin {
     /* cria animação de movimentação do carrossel */
 
-    from {translate: 0;}
-    to {translate: -100%;}
+    from {
+        translate: 0;
+    }
+
+    to {
+        translate: -100%;
+    }
 }
 
 /* dimensionamento do botão de comprar ingresso e texto acima */
-.encerramento{
-    text-align:center
+.encerramento {
+    text-align: center
 }
 
 .encerramento h2 {
@@ -277,7 +283,7 @@ article p {
 
 /* configuração caixa do formulário */
 .caixaIngresso {
-/* caso não clique no botão, não aparece formulário */
+    /* caso não clique no botão, não aparece formulário */
     display: none;
 }
 
@@ -339,7 +345,8 @@ article p {
     margin-right: auto;
 }
 
-.quantidade, .valor {
+.quantidade,
+.valor {
     margin-top: auto;
     font-size: 0.94vw;
     font-weight: bold;
@@ -377,4 +384,61 @@ footer {
 footer p {
     margin: auto;
     text-align: center;
+}
+
+/* site pratos */
+
+
+
+
+/* dimensionamento geral dos pratos */
+.cardapio {
+    padding: 3.5vw;
+
+}
+
+/* dimensionamento das linhas das imagens */
+.pratos {
+    width: 90%;
+    margin: 0 auto;
+    background-color: #F8E0B0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2%;
+
+}
+
+/* separação por linha */
+.linha1,
+.linha2,
+.linha3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* separa os elementos em 3 por linha. */
+    gap: 3vw;
+    margin-bottom: 4vw;
+    border-bottom: 2px solid black;
+    padding-bottom: 3vw;
+}
+
+/* dimensionamento imagens */
+.pratos img {
+    width: 50%;
+    height: 15vw;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+.pratos p {
+    margin: 0.4vw;
+    display: flex;
+}
+
+.pratos figcaption {
+    align-self: flex-end;
+    justify-content: center;
+    display: flex;
+    padding-bottom: 1vw;
+    font-weight: bold;
 }

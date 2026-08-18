@@ -252,7 +252,6 @@ article p {
     text-align: center;
     display: flex;
     justify-content: center;
-    border-top: 0.26vw;
     padding-bottom: 1.56vw;
 }
 
@@ -378,6 +377,7 @@ footer {
     width: 100%;
     text-align: center;
     display: flex;
+    flex-direction: column;
     justify-content: right;
 }
 
@@ -389,6 +389,22 @@ footer p {
 /* site pratos */
 
 
+.btnRetornar {
+    position: absolute;
+    top: 1vw;
+    left: 1vw;
+    padding: 1vw 1.2vw;
+    background-color: white;
+    font-style: bold;
+    border: 2px solid black;
+    border-radius: 0.5vw;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btnRetornar:hover {
+    transform: scale(1.03);
+}
 
 
 /* dimensionamento geral dos pratos */

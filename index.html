@@ -23,9 +23,9 @@
 
         <div class="info1">
 
-            <ul>Data: de 01/08 a 07/08</ul>
-            <ul>Horário: das 10h às 21h</ul>
-            <ul>Local: São Paulo Expo. Rod. dos Imigrantes, 1 - 5 km - Vila Água Funda, São Paulo</ul>
+            <p>Data: de 01/08 a 07/08</p>
+            <p>Horário: das 10h às 21h</p>
+            <p>Local: São Paulo Expo. Rod. dos Imigrantes, 1 - 5 km - Vila Água Funda, São Paulo</p>
 
         </div>
 
@@ -85,58 +85,60 @@
         <div class="carrossel">
             <div class="grupo">
 
-                <div class="card">
+                <figure class="card">
                     <img src="media/abertura.png" alt="abertura">
                     <figcaption>Cerimônia de Abertura</figcaption>
-                </div>
-                <div class="card">
+                </figure>
+                <figure class="card">
                     <img src="media/taiko.png" alt="taiko">
                     <figcaption>Taiko e Tambores Japoneses</figcaption>
-                </div>
-                <div class="card">
+                </figure>
+                <figure class="card">
                     <img src="media/desfile.png" alt="desfile">
                     <figcaption>Desfile das 47 províncias</figcaption>
-                </div>
-                <div class="card">
+                </figure>
+                <figure class="card">
                     <img src="media/cosplay.jpg" alt="cosplay">
                     <figcaption>Concurso Cosplay</figcaption>
-                </div>
-                <div class="card">
+                </figure>
+                <figure class="card">
                     <img src="media/danças.png" alt="danças">
                     <figcaption>Danças regionais</figcaption>
-                </div>
-                <div class="card">
+                </figure>
+                <figure class="card">
                     <img src="media/roleta.png" alt="sorteios">
                     <figcaption>Sorteios</figcaption>
-                </div>
+                </figure>
 
             </div>
-            <div class="grupo">
+           <div class="grupo">
 
-                <div class="card">
+                <figure class="card">
                     <img src="media/abertura.png" alt="abertura">
                     <figcaption>Cerimônia de Abertura</figcaption>
-                </div>
-                <div class="card">
+                </figure>
+                <figure class="card">
                     <img src="media/taiko.png" alt="taiko">
                     <figcaption>Taiko e Tambores Japoneses</figcaption>
-                </div>
-                <div class="card">
+                </figure>
+                <figure class="card">
                     <img src="media/desfile.png" alt="desfile">
                     <figcaption>Desfile das 47 províncias</figcaption>
-                </div>
-                <div class="card">
+                </figure>
+                <figure class="card">
                     <img src="media/cosplay.jpg" alt="cosplay">
                     <figcaption>Concurso Cosplay</figcaption>
-                </div>
-                <div class="card">
+                </figure>
+                <figure class="card">
                     <img src="media/danças.png" alt="danças">
                     <figcaption>Danças regionais</figcaption>
-                </div>
-                <div class="card">
+                </figure>
+                <figure class="card">
                     <img src="media/roleta.png" alt="sorteios">
                     <figcaption>Sorteios</figcaption>
-                </div>
+                </figure>
+
+            </div>
 
             </div>
         </div>
@@ -153,34 +155,34 @@
 
         <div id="caixaIngresso" class="caixaIngresso">
             <div class="formIngresso">
-                <form action="#">
+                <form id="ingresso">
 
                     <div class="seuNome">
                         <label for="name">Nome:</label>
-                        <input type="name" required>
+                        <input type="text" id="name" required>
                     </div>
 
                     <div class="seuEmail">
-                        <label for="name">Email:</label>
-                        <input type="email" required>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required>
                     </div>
 
                     <div class="seuCPF">
-                        <label for="name">CPF:</label>
-                        <input type="text" required>
+                        <label for="cpf">CPF:</label>
+                        <input type="text" id="cpf" maxlength="14" required>
                     </div>
 
                     <div class="selData">
 
                         <h3>Selecione a data do ingresso:</h3>
 
-                        <label for="checkbox"><input type="checkbox">01/08 <strong>R$35</strong></label>
-                        <label for="checkbox"><input type="checkbox">02/08 <strong>R$35</strong></label>
-                        <label for="checkbox"><input type="checkbox">03/08 <strong>R$35</strong></label>
-                        <label for="checkbox"><input type="checkbox">04/08 <strong>R$35</strong></label>
-                        <label for="checkbox"><input type="checkbox">05/08 <strong>R$35</strong></label>
-                        <label for="checkbox"><input type="checkbox">06/08 <strong>R$35</strong></label>
-                        <label for="checkbox"><input type="checkbox">07/08 <strong>R$35</strong></label>
+                        <label for="checkbox"><input type="checkbox" id="data1" value="01/08"> 01/08 <strong>R$35</strong></label>
+                        <label for="checkbox"><input type="checkbox" id="data2" value="02/08"> 02/08 <strong>R$35</strong></label>
+                        <label for="checkbox"><input type="checkbox" id="data3" value="03/08"> 03/08 <strong>R$35</strong></label>
+                        <label for="checkbox"><input type="checkbox" id="data4" value="04/08"> 04/08 <strong>R$35</strong></label>
+                        <label for="checkbox"><input type="checkbox" id="data5" value="05/08"> 05/08 <strong>R$35</strong></label>
+                        <label for="checkbox"><input type="checkbox" id="data6" value="06/08"> 06/08 <strong>R$35</strong></label>
+                        <label for="checkbox"><input type="checkbox" id="data7" value="07/08"> 07/08 <strong>R$35</strong></label>
 
                         <p class="quantidade">Quantidade: </p>
 
@@ -211,8 +213,8 @@
 }
 </script>
 
-    <script type="module" src="scriptBtn.js"></script>
-    <script type="module" src="script3D.js"></script>
+    <script type="module" src="ScriptForm.js"></script>
+    <script type="module" src="Script3D.js"></script>
 </body>
 
 </html>
